@@ -1,0 +1,171 @@
+LCM AND GCF FORMULAS
+
+1. LEAST COMMON MULTIPLE (LCM)
+
+The Least Common Multiple (LCM) of two or more numbers is the smallest positive number that is exactly divisible by all the given numbers.
+
+Formula for LCM of two numbers:
+
+LCM(a, b) = (a × b) / HCF(a, b)
+
+
+LCM OF FRACTIONS
+
+LCM of fractions = LCM of numerators / HCF of denominators
+
+
+Example:
+
+LCM(2/3, 4/5)
+
+= LCM(2, 4) / HCF(3, 5)
+
+= 4 / 1
+
+= 4
+
+
+2. METHODS TO FIND LCM
+
+METHOD 1: PRIME FACTORIZATION
+
+In this method, we write each number as a product of its prime factors. Then, we take every prime factor with its highest power.
+
+Example: Find the LCM of 12 and 30.
+
+Prime factorization of 12:
+
+12 = 2² × 3¹
+
+Prime factorization of 30:
+
+30 = 2¹ × 3¹ × 5¹
+
+Take the highest power of each prime factor:
+
+LCM = 2² × 3¹ × 5¹
+
+LCM = 4 × 3 × 5
+
+LCM = 60
+
+Therefore:
+
+LCM(12, 30) = 60
+
+
+METHOD 2: DIVISION METHOD
+
+The division method can also be used to find the LCM of two or more numbers.
+
+Example: Find the LCM of 12 and 30.
+
+2 | 12, 30
+2 |  6, 15
+3 |  3, 15
+5 |  1,  5
+
+Multiply all the divisors:
+
+LCM = 2 × 2 × 3 × 5
+
+LCM = 60
+
+Therefore:
+
+LCM(12, 30) = 60
+
+
+3. IMPORTANT LCM FORMULA
+
+For two positive integers a and b:
+
+LCM(a, b) × HCF(a, b) = a × b
+
+Therefore:
+
+LCM(a, b) = (a × b) / HCF(a, b)
+
+
+Example:
+
+Find the LCM of 6 and 12.
+
+HCF(6, 12) = 6
+
+LCM(6, 12) = (6 × 12) / 6
+
+LCM(6, 12) = 12
+
+Therefore:
+
+LCM = 12
+
+
+4. PROPERTIES OF LCM
+
+1. Commutative Property
+
+LCM(a, b) = LCM(b, a)
+
+Example:
+
+LCM(4, 6) = LCM(6, 4) = 12
+
+
+2. Associative Property
+
+LCM(a, b, c) = LCM(LCM(a, b), c)
+
+Example:
+
+LCM(2, 3, 4) = 12
+
+
+3. Distributive Property
+
+LCM(a × c, b × c) = c × LCM(a, b)
+
+when the required conditions are satisfied.
+
+
+5. GREATEST COMMON FACTOR (GCF / HCF)
+
+A factor of a number is a number that divides it exactly without leaving a remainder.
+
+Factors of 24:
+
+1, 2, 3, 4, 6, 8, 12, 24
+
+Factors of 36:
+
+1, 2, 3, 4, 6, 9, 12, 18, 36
+
+Common factors of 24 and 36:
+
+1, 2, 3, 4, 6, 12
+
+Therefore:
+
+GCF(24, 36) = 12
+
+GCF is also called HCF (Highest Common Factor).
+
+
+6. IMPORTANT POINTS
+
+• LCM is the smallest positive common multiple of two or more numbers.
+
+• HCF/GCF is the greatest factor common to two or more numbers.
+
+• For two positive integers:
+
+  LCM × HCF = Product of the two numbers
+
+• If either a or b is zero:
+
+  LCM(a, 0) = 0
+
+• In prime factorization, use the highest power of every prime factor to find the LCM.
+
+• In prime factorization, use the lowest power of the common prime factors to find the HCF/GCF.
